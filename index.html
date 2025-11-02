@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Dự báo thời tiết</title>
+</head>
+<body>
+    <h1>Dự báo thời tiết</h1>
+
+    <div id="datetime">--</div>
+
+    <div>
+        <input id="cityInput" type="text" placeholder="Nhập tên thành phố..."/>
+        <button onclick="searchWeather()">Search</button>
+    </div>
+
+    <div class="weather-box">
+        <h2 id="city">--</h2>
+        <img id="icon" src="" alt="Weather Icon"/>
+        <div id="temp">-- °C</div>
+        <div id="desc">--</div>
+        <div class="info" id="humidity">--</div>
+        <div class="info" id="wind">--</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
